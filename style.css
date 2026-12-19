@@ -191,3 +191,27 @@ figcaption {
 .drawer#left-drawer:hover {
     transform: translateX(-200px);
 }
+
+.drawer#bottom-drawer {
+    bottom: -12px;
+    left: 90px;
+    width: 300px;
+    height: 210px;
+    padding-bottom: 12px;
+}
+
+.drawer#bottom-drawer:hover {
+    transform: translateY(190px);
+}
+
+.drawer#right-drawer {
+    top: 50px;
+    right: -12px;
+    width: 220px;
+    height: 210px;
+    padding-right: 12px;
+}
+
+.drawer#right-drawer:hover {
+    transform: translateX(200px);
+}
