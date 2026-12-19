@@ -20,7 +20,7 @@ body {
   align-items: center;
 
 
-  header h1, header p, footer p {
+  header h1, header h2, header p, footer p {
     margin: 4px 0;
   }
 
@@ -28,6 +28,7 @@ body {
 
 a {
     display: block;
+    
 }
 
 aside {
@@ -47,12 +48,18 @@ aside h2 {
     margin: 0 0 12px;
 }
 
+aside h3 {
+    margin: 20px 0 20px;
+    font-style: bold;
+    font-weight: bolder;
+}
+
 aside a {
     display: block;
     margin-top: 6px;
     padding: 6px;
     color: #A68A64;
-    font-weight: bold;
+    font-weight: bolder;
     text-decoration: none;
 }
 
@@ -97,13 +104,14 @@ section {
 }
 
 .notebook h2 {
-    margin: 0 0 18px;
-    font-size: 1.3rem;
+    margin: 0 0 8px;
+    font-size: 1.5rem;
 }
 
 .notebook p {
     margin: 0;
-    font-size: 0.95rem;
+    font-size: 0.85rem;
+    font-weight: bold;
     line-height: 24px;
 }
 
@@ -111,8 +119,9 @@ article,
 figure {
     margin: 0;
     padding: 8px;
-    background: #fffdf8;
+    background: #A68A64;
     font-size: 0.9rem;
+    border-radius: 6px;
 }
 
 article h2,
@@ -142,18 +151,19 @@ figcaption {
     margin-top: 4px;
 }
 
-.github-link {
+.project-link {
     margin: 8px 0 0;
 }
 
-.github-link a {
+.project-link a {
     display: inline-block;
     padding: 4px 6px;
-    background: #fffdf8;
+    background: #A68A64;
     color: #362307;
     text-decoration: none;
     font-weight: bold;
     font-size: 0.8rem;
+    border-radius: 4px;
 }
 
 .drawer {
@@ -172,30 +182,29 @@ figcaption {
     top: -12px;
     left: 90px;
     width: 300px;
-    height: 210px;
+    height: 225px;
     padding-top: 12px;
 }
 
 .drawer#top-drawer:hover {
-    transform: translateY(-190px);
+    transform: translateY(-205px);
 }
 
-.drawer#left-drawer {
-    top: 50px;
-    left: -12px;
-    width: 220px;
-    height: 210px;
-    padding-left: 12px;
+.drawer#right-drawer {
+    top: 40px;
+    right: -12px;
+    width: 240px;
+    height: 240px;
+    padding-right: 12px;
 }
 
-.drawer#left-drawer:hover {
-    transform: translateX(-200px);
+.drawer#right-drawer:hover {
+    transform: translateX(220px);
 }
-
 .drawer#bottom-drawer {
     bottom: -12px;
-    left: 90px;
-    width: 300px;
+    left: 60px;
+    width: 360px;
     height: 210px;
     padding-bottom: 12px;
 }
@@ -203,15 +212,16 @@ figcaption {
 .drawer#bottom-drawer:hover {
     transform: translateY(190px);
 }
+    
 
-.drawer#right-drawer {
-    top: 50px;
-    right: -12px;
-    width: 220px;
-    height: 210px;
-    padding-right: 12px;
+.drawer#left-drawer {
+    top: 35px;
+    left: -12px;
+    width: 250px;
+    height: 260px;
+    padding-left: 12px;
 }
 
-.drawer#right-drawer:hover {
-    transform: translateX(200px);
+.drawer#left-drawer:hover {
+    transform: translateX(-230px);
 }
