@@ -1,6 +1,6 @@
 # Desk-O-Memories
 
-Desk-O-Memories (or Desk'o Mem'ries) is a website that has desk full of my memories of my game developing journey.
+Desk-O-Memories (or Desk'o Mem'ries) is a website that has desk full of my memories of my game development journey.
 
 ## Features It Currently Has
 1. A desk with 4 different drawers, each one has different content inside,
